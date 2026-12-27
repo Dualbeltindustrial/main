@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -415,6 +416,75 @@
             border-top: 1px solid var(--border);
         }
 
+        /* NUEVA SECCIÓN: SUBVENCIÓN ICECYL */
+
+        .icecyl-section {
+            background: var(--bg);
+            padding: 4.5rem 1.5rem;
+        }
+
+        .icecyl-content {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 3rem;
+            text-align: center;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--primary);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .icecyl-region {
+            display: inline-block;
+            color: var(--secondary);
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            margin-bottom: 1rem;
+        }
+
+        .icecyl-content h2 {
+            color: var(--primary);
+            font-size: clamp(1.5rem, 3.5vw, 2rem);
+            font-weight: 800;
+            line-height: 1.3;
+            margin-bottom: 1.2rem;
+        }
+
+        .icecyl-content p {
+            color: var(--text-light);
+            font-size: 0.98rem;
+            line-height: 1.85;
+        }
+
+        /* IMAGEN PEQUEÑA DE LA SUBVENCIÓN */
+
+        .icecyl-image {
+            display: flex;
+            justify-content: center;
+            margin: 20px auto 0;
+        }
+
+        .icecyl-image img {
+            display: block;
+            width: 100%;
+            max-width: 380px;
+            height: auto;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .icecyl-content {
+                padding: 2rem 1.3rem;
+            }
+
+            .icecyl-image img {
+                max-width: 280px;
+            }
+        }
+
         footer {
             background: #0a0f1a;
             color: #94a3b8;
@@ -691,6 +761,31 @@
                     <img src="https://cdn.phototourl.com/member/2026-11-12-2d3a9e34-e028-4930-aa42-ee2b0d9b77f3.jpg" alt="Furgoneta Dualbelt 2">
                     <div class="caption">Flota operativa · Servicio 24/7</div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVA SECCIÓN: PROYECTO SUBVENCIONADO -->
+
+    <section class="icecyl-section">
+        <div class="container">
+            <div class="icecyl-content">
+
+                <span class="icecyl-region">CASTILLA Y LEÓN</span>
+
+                <h2>Proyecto Subvencionado por la Junta de Castilla y León (ICECYL)</h2>
+
+                <p>
+                    DUALBELTINDUSTRIAL, S.L. ha recibido una subvención del Instituto para la Competitividad Empresarial de Castilla y León (ICECYL) dentro de la Convocatoria 2026 – Creación de Empresas (Expediente 01/26/BU/0013), destinada a apoyar el proyecto de montaje y reparación de bandas transportadoras de caucho, PVC y PU en nuestro centro de trabajo de Valle de Mena (Burgos).
+                </p>
+
+                <div class="icecyl-image">
+                    <img
+                        src="https://plain-weur-prod-public.komododecks.com/202612/27/9t7OOBGQH4ynsa8wOANi/image.jpg"
+                        alt="Imagen del proyecto subvencionado por ICECYL"
+                    >
+                </div>
+
             </div>
         </div>
     </section>
